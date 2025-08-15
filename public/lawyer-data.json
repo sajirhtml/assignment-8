@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Ariana Mitchell",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/050/540/325/small/african-american-male-lawyer-in-professional-office-setting-smiling-and-confident-business-attire-legal-profession-portrait-for-corporate-use-design-for-print-card-poster-photo.jpg",
+    "sector": "Corporate Law",
+    "fee": 250,
+    "availability": ["Monday", "Wednesday", "Friday"],
+    "license_number": "CL-984521",
+    "years_experience": 12
+  },
+  {
+    "name": "James O'Connor",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzTQKVvub4dggwOew6ODP7NNDugyo5O0elQ&s",
+    "sector": "Criminal Defense",
+    "fee": 300,
+    "availability": ["Tuesday", "Thursday", "Saturday"],
+    "license_number": "CD-453872",
+    "years_experience": 15
+  },
+  {
+    "name": "Sophia Bennett",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR_ePtysEFpu-GyGFadWXBKHzdThb7Z29y1Q&s",
+    "sector": "Family Law",
+    "fee": 180,
+    "availability": ["Monday", "Tuesday", "Friday"],
+    "license_number": "FL-778201",
+    "years_experience": 9
+  },
+  {
+    "name": "Daniel Rivera",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvcOwAjtQCKHxFp-AWQORfRJk5HY-gZ8QV1w&s",
+    "sector": "Immigration Law",
+    "fee": 220,
+    "availability": ["Wednesday", "Thursday", "Sunday"],
+    "license_number": "IL-634598",
+    "years_experience": 11
+  },
+  {
+    "name": "Olivia Chen",
+    "image": "https://media.istockphoto.com/id/1587604256/photo/portrait-lawyer-and-black-woman-with-tablet-smile-and-happy-in-office-workplace-african.jpg?s=612x612&w=0&k=20&c=n9yulMNKdIYIQC-Qns8agFj6GBDbiKyPRruaUTh4MKs=",
+    "sector": "Intellectual Property",
+    "fee": 270,
+    "availability": ["Monday", "Thursday", "Friday"],
+    "license_number": "IP-129845",
+    "years_experience": 14
+  },
+  {
+    "name": "William Hayes",
+    "image": "https://media.istockphoto.com/id/1162147902/photo/lawyer.jpg?s=1024x1024&w=is&k=20&c=AKQd_SaurVciS-t3a9tuJADpND8aNNGOjwa3MVe27fE=",
+    "sector": "Tax Law",
+    "fee": 240,
+    "availability": ["Tuesday", "Wednesday", "Saturday"],
+    "license_number": "TX-895431",
+    "years_experience": 10
+  },
+  {
+    "name": "Isabella Rossi",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/050/540/325/small/african-american-male-lawyer-in-professional-office-setting-smiling-and-confident-business-attire-legal-profession-portrait-for-corporate-use-design-for-print-card-poster-photo.jpg",
+    "sector": "Environmental Law",
+    "fee": 260,
+    "availability": ["Monday", "Wednesday", "Saturday"],
+    "license_number": "EL-456732",
+    "years_experience": 13
+  },
+  {
+    "name": "Benjamin Carter",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzTQKVvub4dggwOew6ODP7NNDugyo5O0elQ&s",
+    "sector": "Labor & Employment",
+    "fee": 210,
+    "availability": ["Tuesday", "Thursday", "Sunday"],
+    "license_number": "LE-753190",
+    "years_experience": 8
+  },
+  {
+    "name": "Emily Foster",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR_ePtysEFpu-GyGFadWXBKHzdThb7Z29y1Q&s",
+    "sector": "Real Estate Law",
+    "fee": 230,
+    "availability": ["Wednesday", "Friday", "Saturday"],
+    "license_number": "RE-893450",
+    "years_experience": 12
+  },
+  {
+    "name": "Lucas Mendes",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvcOwAjtQCKHxFp-AWQORfRJk5HY-gZ8QV1w&s",
+    "sector": "Maritime Law",
+    "fee": 280,
+    "availability": ["Monday", "Tuesday", "Thursday"],
+    "license_number": "ML-674520",
+    "years_experience": 16
+  },
+  {
+    "name": "Hannah Kim",
+    "image": "https://media.istockphoto.com/id/1587604256/photo/portrait-lawyer-and-black-woman-with-tablet-smile-and-happy-in-office-workplace-african.jpg?s=612x612&w=0&k=20&c=n9yulMNKdIYIQC-Qns8agFj6GBDbiKyPRruaUTh4MKs=",
+    "sector": "Human Rights Law",
+    "fee": 200,
+    "availability": ["Tuesday", "Friday", "Sunday"],
+    "license_number": "HR-214785",
+    "years_experience": 7
+  },
+  {
+    "name": "Ethan Walker",
+    "image": "https://media.istockphoto.com/id/1162147902/photo/lawyer.jpg?s=1024x1024&w=is&k=20&c=AKQd_SaurVciS-t3a9tuJADpND8aNNGOjwa3MVe27fE=",
+    "sector": "Banking & Finance",
+    "fee": 320,
+    "availability": ["Wednesday", "Thursday", "Saturday"],
+    "license_number": "BF-532198",
+    "years_experience": 18
+  }
+]
